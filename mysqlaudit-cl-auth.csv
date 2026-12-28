@@ -1,0 +1,114 @@
+﻿TimeGenerated,DeviceName,Username,IpAddress,ActionType,RawData
+"Dec 24, 2026 10:07:14 PM",corp-x7n-y24a,root,localhost,LogonSuccess,2026-12-25T03:07:14.072203Z    11 Connect root@localhost on  using TCP/IP
+"Dec 24, 2026 10:07:12 PM",corp-x7n-y24a,root,localhost,LogonSuccess,2026-12-25T03:07:12.046287Z    10 Connect root@localhost on  using TCP/IP
+"Dec 24, 2026 10:06:57 PM",corp-x7n-y24a,root,localhost,LogonSuccess,2026-12-25T03:06:57.624264Z     9 Connect root@localhost on  using SSL/TLS
+"Dec 24, 2026 10:06:57 PM",corp-x7n-y24a,root,localhost,LogonSuccess,2026-12-25T03:06:57.589548Z     8 Connect root@localhost on  using SSL/TLS
+"Dec 24, 2026 10:03:20 PM",corp-x7n-y24a,root,localhost,LogonSuccess,2026-12-25T03:03:20.313348Z    64 Connect root@localhost on  using TCP/IP
+"Dec 24, 2026 10:03:18 PM",corp-x7n-y24a,root,localhost,LogonSuccess,2026-12-25T03:03:18.284972Z    63 Connect root@localhost on  using TCP/IP
+"Dec 24, 2026 10:03:02 PM",corp-x7n-y24a,root,localhost,LogonSuccess,2026-12-25T03:03:02.472226Z    61 Connect root@localhost on  using SSL/TLS
+"Dec 24, 2026 10:03:02 PM",corp-x7n-y24a,root,localhost,LogonSuccess,2026-12-25T03:03:02.508976Z    62 Connect root@localhost on  using SSL/TLS
+"Dec 24, 2026 9:32:30 PM",corp-x7n-y24a,root,185.242.3.62,LogonSuccess,2026-12-25T02:32:29.931665Z    60 Connect root@185.242.3.62 on  using TCP/IP
+"Dec 24, 2026 9:32:29 PM",corp-x7n-y24a,root,185.242.3.62,LogonSuccess,2026-12-25T02:32:29.096634Z    58 Connect root@185.242.3.62 on  using TCP/IP
+"Dec 24, 2026 9:32:29 PM",corp-x7n-y24a,root,185.242.3.62,LogonSuccess,2026-12-25T02:32:29.462161Z    59 Connect root@185.242.3.62 on  using TCP/IP
+"Dec 24, 2026 9:32:28 PM",corp-x7n-y24a,root,185.242.3.62,LogonFailure,2026-12-25T02:32:28.822832Z    57 Connect Access denied for user 'root'@'185.242.3.62' (using password: NO)
+"Dec 24, 2026 9:32:21 PM",corp-x7n-y24a,root,185.242.3.62,LogonFailure,2026-12-25T02:32:21.369229Z    55 Connect Access denied for user 'root'@'185.242.3.62' (using password: NO)
+"Dec 24, 2026 9:32:21 PM",corp-x7n-y24a,root,185.242.3.62,LogonSuccess,2026-12-25T02:32:21.649105Z    56 Connect root@185.242.3.62 on  using TCP/IP
+"Dec 24, 2026 8:52:43 PM",corp-x7n-y24a,,,LogonSuccess,2026-12-25T01:52:43.367936Z    53 Connect 
+"Dec 24, 2026 8:22:32 PM",corp-x7n-y24a,,,LogonSuccess,2026-12-25T01:22:32.676577Z    52 Connect 
+"Dec 24, 2026 7:20:12 PM",corp-x7n-y24a,root,localhost,LogonSuccess,2026-12-25T00:20:12.382149Z    50 Connect root@localhost on  using TCP/IP
+"Dec 24, 2026 7:20:10 PM",corp-x7n-y24a,root,localhost,LogonSuccess,2026-12-25T00:20:10.339623Z    49 Connect root@localhost on  using TCP/IP
+"Dec 24, 2026 7:19:52 PM",corp-x7n-y24a,root,localhost,LogonFailure,2026-12-25T00:19:52.282064Z    48 Connect Access denied for user 'root'@'localhost' (using password: NO)
+"Dec 24, 2026 7:06:29 PM",corp-x7n-y24a,root,localhost,LogonSuccess,2026-12-25T00:06:29.448083Z    47 Connect root@localhost on  using SSL/TLS
+"Dec 24, 2026 7:06:29 PM",corp-x7n-y24a,root,localhost,LogonSuccess,2026-12-25T00:06:29.404333Z    46 Connect root@localhost on  using SSL/TLS
+"Dec 24, 2026 6:12:02 PM",corp-x7n-y24a,root,185.242.3.66,LogonSuccess,2026-12-24T23:12:02.114484Z    42 Connect root@185.242.3.66 on  using TCP/IP
+"Dec 24, 2026 6:12:01 PM",corp-x7n-y24a,root,185.242.3.66,LogonSuccess,2026-12-24T23:12:01.250000Z    40 Connect root@185.242.3.66 on  using TCP/IP
+"Dec 24, 2026 6:12:01 PM",corp-x7n-y24a,root,185.242.3.66,LogonSuccess,2026-12-24T23:12:01.620710Z    41 Connect root@185.242.3.66 on  using TCP/IP
+"Dec 24, 2026 6:12:01 PM",corp-x7n-y24a,root,185.242.3.66,LogonFailure,2026-12-24T23:12:00.969880Z    39 Connect Access denied for user 'root'@'185.242.3.66' (using password: NO)
+"Dec 24, 2026 6:11:47 PM",corp-x7n-y24a,root,185.242.3.66,LogonSuccess,2026-12-24T23:11:47.517410Z    38 Connect root@185.242.3.66 on  using TCP/IP
+"Dec 24, 2026 6:11:47 PM",corp-x7n-y24a,root,185.242.3.66,LogonFailure,2026-12-24T23:11:47.231524Z    37 Connect Access denied for user 'root'@'185.242.3.66' (using password: NO)
+"Dec 24, 2026 4:37:04 PM",corp-x7n-y24a,root,35.187.30.227,LogonFailure,2026-12-24T21:37:04.626989Z    34 Connect Access denied for user 'root'@'35.187.30.227' (using password: NO)
+"Dec 24, 2026 2:56:50 PM",corp-x7n-y24a,sa,213.209.159.115,LogonFailure,2026-12-24T19:56:50.357184Z    22 Connect Access denied for user 'sa'@'213.209.159.115' (using password: NO)
+"Dec 24, 2026 2:56:50 PM",corp-x7n-y24a,root,213.209.159.115,LogonSuccess,2026-12-24T19:56:50.811432Z    23 Connect root@213.209.159.115 on  using SSL/TLS
+"Dec 24, 2026 2:56:49 PM",corp-x7n-y24a,root,213.209.159.115,LogonFailure,2026-12-24T19:56:49.227833Z    20 Connect Access denied for user 'root'@'213.209.159.115' (using password: NO)
+"Dec 24, 2026 2:56:49 PM",corp-x7n-y24a,admin,213.209.159.115,LogonFailure,2026-12-24T19:56:49.792657Z    21 Connect Access denied for user 'admin'@'213.209.159.115' (using password: NO)
+"Dec 24, 2026 11:20:39 AM",corp-x7n-y24a,root,64.89.163.139,LogonFailure,2026-12-24T16:20:39.014258Z    15 Connect Access denied for user 'root'@'64.89.163.139' (using password: NO)
+"Dec 24, 2026 11:19:32 AM",corp-x7n-y24a,root,64.89.163.139,LogonSuccess,2026-12-24T16:19:31.853164Z    14 Connect root@64.89.163.139 on  using TCP/IP
+"Dec 24, 2026 11:19:31 AM",corp-x7n-y24a,root,64.89.163.139,LogonFailure,2026-12-24T16:19:31.391000Z    13 Connect Access denied for user 'root'@'64.89.163.139' (using password: NO)
+"Dec 24, 2026 2:37:29 AM",corp-x7n-y24a,root,45.153.34.81,LogonSuccess,2026-12-24T07:37:29.623185Z   136 Connect root@45.153.34.81 on  using TCP/IP
+"Dec 24, 2026 2:37:29 AM",corp-x7n-y24a,root,45.153.34.81,LogonSuccess,2026-12-24T07:37:29.153727Z   135 Connect root@45.153.34.81 on  using TCP/IP
+"Dec 24, 2026 2:37:28 AM",corp-x7n-y24a,root,45.153.34.81,LogonSuccess,2026-12-24T07:37:28.779845Z   134 Connect root@45.153.34.81 on  using TCP/IP
+"Dec 24, 2026 2:37:28 AM",corp-x7n-y24a,root,45.153.34.81,LogonFailure,2026-12-24T07:37:28.498174Z   133 Connect Access denied for user 'root'@'45.153.34.81' (using password: NO)
+"Dec 24, 2026 2:37:19 AM",corp-x7n-y24a,root,45.153.34.81,LogonSuccess,2026-12-24T07:37:19.803845Z   132 Connect root@45.153.34.81 on  using TCP/IP
+"Dec 24, 2026 2:37:19 AM",corp-x7n-y24a,root,45.153.34.81,LogonFailure,2026-12-24T07:37:19.182693Z   131 Connect Access denied for user 'root'@'45.153.34.81' (using password: NO)
+"Dec 24, 2026 12:37:32 AM",corp-x7n-y24a,root,185.242.3.69,LogonFailure,2026-12-24T05:37:32.087186Z   129 Connect Access denied for user 'root'@'185.242.3.69' (using password: NO)
+"Dec 23, 2026 10:32:50 PM",corp-x7n-y24a,,,LogonSuccess,2026-12-24T03:32:49.992729Z   121 Connect 
+"Dec 23, 2026 10:12:15 PM",corp-x7n-y24a,root,45.86.202.4,LogonSuccess,2026-12-24T03:12:15.940025Z   120 Connect root@45.86.202.4 on  using SSL/TLS
+"Dec 23, 2026 10:10:12 PM",corp-x7n-y24a,root,213.209.159.115,LogonSuccess,2026-12-24T03:10:12.045498Z   119 Connect root@213.209.159.115 on  using SSL/TLS
+"Dec 23, 2026 10:10:11 PM",corp-x7n-y24a,sa,213.209.159.115,LogonFailure,2026-12-24T03:10:11.597837Z   118 Connect Access denied for user 'sa'@'213.209.159.115' (using password: NO)
+"Dec 23, 2026 10:10:11 PM",corp-x7n-y24a,admin,213.209.159.115,LogonFailure,2026-12-24T03:10:11.056949Z   117 Connect Access denied for user 'admin'@'213.209.159.115' (using password: NO)
+"Dec 23, 2026 10:10:10 PM",corp-x7n-y24a,root,213.209.159.115,LogonFailure,2026-12-24T03:10:10.606962Z   116 Connect Access denied for user 'root'@'213.209.159.115' (using password: NO)
+"Dec 23, 2026 9:16:41 PM",corp-x7n-y24a,root,185.242.3.67,LogonSuccess,2026-12-24T02:16:41.373264Z   110 Connect root@185.242.3.67 on  using TCP/IP
+"Dec 23, 2026 9:16:41 PM",corp-x7n-y24a,root,185.242.3.67,LogonSuccess,2026-12-24T02:16:41.840268Z   111 Connect root@185.242.3.67 on  using TCP/IP
+"Dec 23, 2026 9:16:41 PM",corp-x7n-y24a,root,185.242.3.67,LogonSuccess,2026-12-24T02:16:40.999381Z   109 Connect root@185.242.3.67 on  using TCP/IP
+"Dec 23, 2026 9:16:40 PM",corp-x7n-y24a,root,185.242.3.67,LogonFailure,2026-12-24T02:16:40.713648Z   108 Connect Access denied for user 'root'@'185.242.3.67' (using password: NO)
+"Dec 23, 2026 9:16:25 PM",corp-x7n-y24a,root,185.242.3.67,LogonSuccess,2026-12-24T02:16:25.363211Z   107 Connect root@185.242.3.67 on  using TCP/IP
+"Dec 23, 2026 9:16:24 PM",corp-x7n-y24a,root,185.242.3.67,LogonFailure,2026-12-24T02:16:24.780370Z   106 Connect Access denied for user 'root'@'185.242.3.67' (using password: NO)
+"Dec 23, 2026 8:37:47 PM",corp-x7n-y24a,root,185.242.3.67,LogonSuccess,2026-12-24T01:37:47.066371Z    94 Connect root@185.242.3.67 on  using TCP/IP
+"Dec 23, 2026 8:37:46 PM",corp-x7n-y24a,root,185.242.3.67,LogonSuccess,2026-12-24T01:37:46.093568Z    93 Connect root@185.242.3.67 on  using TCP/IP
+"Dec 23, 2026 8:37:45 PM",corp-x7n-y24a,root,185.242.3.67,LogonSuccess,2026-12-24T01:37:45.389805Z    92 Connect root@185.242.3.67 on  using TCP/IP
+"Dec 23, 2026 8:37:44 PM",corp-x7n-y24a,root,185.242.3.67,LogonFailure,2026-12-24T01:37:44.560656Z    91 Connect Access denied for user 'root'@'185.242.3.67' (using password: NO)
+"Dec 23, 2026 8:37:31 PM",corp-x7n-y24a,root,185.242.3.67,LogonSuccess,2026-12-24T01:37:31.198060Z    90 Connect root@185.242.3.67 on  using TCP/IP
+"Dec 23, 2026 8:37:30 PM",corp-x7n-y24a,root,185.242.3.67,LogonFailure,2026-12-24T01:37:30.806270Z    89 Connect Access denied for user 'root'@'185.242.3.67' (using password: NO)
+"Dec 23, 2026 7:15:15 PM",corp-x7n-y24a,,,LogonSuccess,2026-12-24T00:15:14.834455Z    85 Connect 
+"Dec 23, 2026 7:07:27 PM",corp-x7n-y24a,,,LogonSuccess,2026-12-24T00:07:27.320014Z    84 Connect 
+"Dec 23, 2026 7:06:33 PM",corp-x7n-y24a,,,LogonSuccess,2026-12-24T00:06:33.486864Z    83 Connect 
+"Dec 23, 2026 6:05:05 PM",corp-x7n-y24a,root,165.154.162.193,LogonSuccess,2026-12-23T23:05:05.271021Z    82 Connect root@165.154.162.193 on 1111 using TCP/IP
+"Dec 23, 2026 5:44:43 PM",corp-x7n-y24a,,,LogonSuccess,2026-12-23T22:44:43.748129Z    79 Connect 
+"Dec 23, 2026 5:25:26 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:25:26.099579Z    78 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:25:20 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:25:19.969175Z    77 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:25:19 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:25:19.295439Z    76 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:25:18 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:25:18.195475Z    75 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:25:15 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:25:15.428729Z    74 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:25:14 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:25:14.809007Z    73 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:25:13 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:25:13.514613Z    72 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:25:10 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:25:10.858303Z    71 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:25:10 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:25:10.034171Z    70 Connect root@185.242.3.74 on world using TCP/IP
+"Dec 23, 2026 5:25:09 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:25:09.340919Z    69 Connect root@185.242.3.74 on world using TCP/IP
+"Dec 23, 2026 5:25:08 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:25:08.031282Z    68 Connect root@185.242.3.74 on world using TCP/IP
+"Dec 23, 2026 5:25:04 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:25:04.213350Z    67 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:25:03 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:25:03.569620Z    66 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:25:02 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:25:02.523183Z    65 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:25:01 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:25:01.652405Z    64 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:56 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:56.877177Z    63 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:55 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:55.402425Z    62 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:53 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:53.293202Z    61 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:51 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:51.857302Z    60 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:50 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:50.564032Z    59 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:49 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:49.482056Z    58 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:47 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:47.885163Z    56 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:43 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:43.380632Z    54 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:41 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:41.241924Z    53 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:34 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:33.970186Z    52 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:22 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:22.023400Z    50 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:20 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:20.466098Z    49 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:09 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:09.594039Z    47 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:08 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:08.481312Z    46 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:06 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:05.972634Z    44 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:06 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:06.569238Z    45 Connect root@185.242.3.74 on sakila using TCP/IP
+"Dec 23, 2026 5:24:05 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:05.309035Z    43 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:24:04 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:04.743382Z    42 Connect root@185.242.3.74 on recover_your_data using TCP/IP
+"Dec 23, 2026 5:24:04 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:04.073354Z    41 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:24:03 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:03.701085Z    40 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:24:02 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:24:02.686460Z    38 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:23:47 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:23:47.337311Z    36 Connect root@185.242.3.74 on cr_corp_x7n using TCP/IP
+"Dec 23, 2026 5:23:46 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:23:46.361268Z    35 Connect root@185.242.3.74 on cr_corp_x7n using TCP/IP
+"Dec 23, 2026 5:23:44 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:23:44.895436Z    33 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:23:44 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:23:44.429210Z    32 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:23:44 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:23:43.971140Z    31 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:23:42 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:23:42.633957Z    30 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:23:42 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:23:42.169043Z    29 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:23:41 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:23:41.805281Z    28 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 5:23:41 PM",corp-x7n-y24a,root,185.242.3.74,LogonFailure,2026-12-23T22:23:41.532026Z    27 Connect Access denied for user 'root'@'185.242.3.74' (using password: NO)
+"Dec 23, 2026 5:23:25 PM",corp-x7n-y24a,root,185.242.3.74,LogonFailure,2026-12-23T22:23:25.023629Z    25 Connect Access denied for user 'root'@'185.242.3.74' (using password: NO)
+"Dec 23, 2026 5:23:25 PM",corp-x7n-y24a,root,185.242.3.74,LogonSuccess,2026-12-23T22:23:25.502738Z    26 Connect root@185.242.3.74 on  using TCP/IP
+"Dec 23, 2026 4:09:41 PM",corp-x7n-y24a,root,35.195.11.198,LogonFailure,2026-12-23T21:09:40.932729Z    17 Connect Access denied for user 'root'@'35.195.11.198' (using password: NO)
